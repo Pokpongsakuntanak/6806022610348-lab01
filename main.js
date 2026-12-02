@@ -15,3 +15,4 @@ for (const item of items) {
   li.textContent = `${item.name} - ${status}`
   equipmentList.appendChild(li)
 }
+ <script type="module" src="/hw1.js"></script>
